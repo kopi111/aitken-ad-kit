@@ -1,0 +1,53 @@
+{
+  "id": "2026-11-27",
+  "project": "money-path",
+  "angle": "one-feature spotlight: Reports in Money Path (reports-scroll only, explained): spending by category in bars → 'Against August' shows each category up or down against last month",
+  "title": "Money Path reports spotlight ad",
+  "segments": [
+    {
+      "kind": "text",
+      "dur": 2.5,
+      "head": "You spend more than<br><g>last month?</g><small>One screen tells you straight</small>"
+    },
+    {
+      "clip": "money-path/reports-scroll",
+      "device": "phone",
+      "from": 0,
+      "dur": 1.5,
+      "enter": "rise",
+      "head": "Where it went, <g>by category</g>",
+      "pills": [
+        {"at": 0.6, "text": "Rent, groceries, eating out", "icon": "▤", "y": 1480}
+      ]
+    },
+    {
+      "clip": "money-path/reports-scroll",
+      "device": "phone",
+      "from": 1.5,
+      "dur": 3.0,
+      "dim": true,
+      "head": "Then <g>against last month</g>",
+      "pills": [
+        {"at": 0.9, "text": "Eating out: 39% more", "icon": "↑", "y": 1100},
+        {"at": 1.9, "text": "Up or down, at a glance", "icon": "✓", "y": 1480}
+      ]
+    },
+    {
+      "kind": "text",
+      "dur": 2.6,
+      "head": "No spreadsheet.<br><g>No guessing</g><small>The app does the comparing for you</small>"
+    },
+    {
+      "kind": "text",
+      "dur": 2.5,
+      "head": "An Android app<br><g>we built</g><small>Your app idea could be next</small>"
+    }
+  ],
+  "end": {
+    "dur": 4.0,
+    "cta": "Got an app idea?<br>Comment <g>WEBSITE</g><br>and we'll DM you"
+  },
+  "short": [0, 2],
+  "caption": "You spend more than last month? 📊\n\nMoney Path is a budgeting app we built. The Reports screen shows where your money went by category, then puts each one against last month, so you see what went up at a glance.\n\nWebsites · Web apps · Mobile apps\nGot an app idea? Comment WEBSITE and we'll DM you 👇",
+  "hashtags": ["#jamaica", "#jamaicabusiness", "#appdevelopment", "#mobileapp", "#smallbusinessjamaica", "#aitkentechnology"]
+}

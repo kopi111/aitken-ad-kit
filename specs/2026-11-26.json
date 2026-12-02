@@ -1,0 +1,67 @@
+{
+  "id": "2026-11-26",
+  "project": "aitken-shipping",
+  "angle": "problem → fix (after hours): customers want a price, a booking or a parcel update when you're closed → demo courier site lets them price it, book it and track it themselves, any hour",
+  "title": "Aitken Shipping after-hours problem → fix ad",
+  "segments": [
+    {
+      "kind": "text",
+      "dur": 2.5,
+      "head": "Closed for the night?<br>Your <g>website isn't</g><small>Customers still want answers at 11 PM</small>"
+    },
+    {
+      "clip": "aitken-shipping/home-hero-desktop",
+      "device": "laptop",
+      "from": 0,
+      "dur": 2.5,
+      "enter": "rise",
+      "head": "Open <g>any hour</g>, no phone needed",
+      "pills": [
+        {"at": 0.8, "text": "A courier site we built", "icon": "✓", "y": 1300}
+      ]
+    },
+    {
+      "clip": "aitken-shipping/instant-quote-phone",
+      "device": "phone",
+      "from": 1.6,
+      "dur": 6.0,
+      "head": "They <g>price it</g> themselves",
+      "pills": [
+        {"at": 0.6, "text": "Pick the route", "icon": "→", "y": 1300},
+        {"at": 5.2, "text": "Itemised total", "icon": "$", "y": 1480}
+      ]
+    },
+    {
+      "clip": "aitken-shipping/book-shipment-phone",
+      "device": "phone",
+      "from": 1.2,
+      "dur": 5.0,
+      "head": "They <g>book it</g>",
+      "pills": [
+        {"at": 4.4, "text": "Booking confirmed", "icon": "✓", "y": 1300}
+      ]
+    },
+    {
+      "clip": "aitken-shipping/track-parcel-phone",
+      "device": "phone",
+      "from": 0.8,
+      "dur": 4.2,
+      "head": "They <g>track it</g>",
+      "pills": [
+        {"at": 2.1, "text": "Status: In transit", "icon": "●", "y": 1300}
+      ]
+    },
+    {
+      "kind": "text",
+      "dur": 2.5,
+      "head": "Imagine this for<br><g>your business</g><small>A demo courier website we built</small>"
+    }
+  ],
+  "end": {
+    "dur": 4.0,
+    "cta": "Run a business?<br>Comment <g>WEBSITE</g><br>and we'll DM you"
+  },
+  "short": [0, 4],
+  "caption": "Closed for the night? Your website isn't 🌙\n\nCustomers don't stop asking when you lock up. On a courier website we built, they can:\n💲 Price it themselves, itemised\n📦 Book it\n📍 Track it\n\nNo waiting till morning for a reply. Imagine this for your business.\n\nWebsites · Web apps · Mobile apps\nComment WEBSITE and we'll DM you 👇",
+  "hashtags": ["#jamaica", "#jamaicabusiness", "#webdesign", "#smallbusinessjamaica", "#caribbeanbusiness", "#aitkentechnology"]
+}

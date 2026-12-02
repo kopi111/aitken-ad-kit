@@ -1,0 +1,57 @@
+{
+  "id": "2026-11-30",
+  "project": "money-path",
+  "angle": "\"3 signs your idea needs an app\": people use it every day → today-scroll, it holds private info → PIN lock + encrypted, it must work with no signal → logging a spend offline; shown on the Android app we built",
+  "title": "Money Path 3 signs your idea needs an app ad",
+  "segments": [
+    {
+      "kind": "text",
+      "dur": 2.5,
+      "head": "3 signs your idea<br>needs an <g>app</g><small>Not just a website</small>"
+    },
+    {
+      "clip": "money-path/today-scroll",
+      "device": "phone",
+      "from": 0,
+      "dur": 4.0,
+      "enter": "rise",
+      "head": "1. People use it <g>every day</g>",
+      "pills": [
+        {"at": 1.0, "text": "What's left, at a glance", "icon": "$", "y": 1300}
+      ]
+    },
+    {
+      "clip": "money-path/lock-unlock",
+      "device": "phone",
+      "from": 0,
+      "dur": 3.7,
+      "head": "2. It holds <g>private info</g>",
+      "pills": [
+        {"at": 1.0, "text": "PIN lock, fingerprint too", "icon": "✓", "y": 1300},
+        {"at": 2.4, "text": "Encrypted on the phone", "icon": "✓", "y": 1450}
+      ]
+    },
+    {
+      "clip": "money-path/log-spending",
+      "device": "phone",
+      "from": 0.5,
+      "dur": 5.0,
+      "head": "3. It must work <g>with no signal</g>",
+      "pills": [
+        {"at": 3.4, "text": "Works with no internet", "icon": "✓", "y": 1300}
+      ]
+    },
+    {
+      "kind": "text",
+      "dur": 2.5,
+      "head": "Sound like<br><g>your idea?</g><small>We built this Android app</small>"
+    }
+  ],
+  "end": {
+    "dur": 4.0,
+    "cta": "Got an idea?<br>Comment <g>WEBSITE</g><br>and we'll DM you"
+  },
+  "short": [0, 2],
+  "caption": "3 signs your idea needs an app, not just a website 📱\n\n1. People use it every day\n2. It holds private info\n3. It has to work with no signal\n\nMoney Path is an Android app we built: PIN lock with fingerprint, encrypted on the phone, and it works with no internet.\n\nWebsites · Web apps · Mobile apps\nGot an idea? Comment WEBSITE and we'll DM you 👇",
+  "hashtags": ["#jamaica", "#jamaicabusiness", "#appdevelopment", "#mobileapp", "#smallbusinessjamaica", "#caribbeanbusiness", "#aitkentechnology"]
+}

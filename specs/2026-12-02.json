@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-02",
+  "project": "summer-splash",
+  "angle": "one-feature spotlight: the homepage explained, one scroll (what you do + free-quote button up top → services with photos → why choose us → reviews); everything a customer needs before they call",
+  "title": "Summer Splash homepage spotlight ad",
+  "segments": [
+    {
+      "kind": "text",
+      "dur": 2.5,
+      "head": "One scroll.<br><g>Dem decide.</g><small>What your homepage must show</small>"
+    },
+    {
+      "clip": "summer-splash/home-scroll-phone",
+      "device": "phone",
+      "from": 0,
+      "dur": 2.4,
+      "enter": "rise",
+      "head": "Up top: <g>what you do</g>",
+      "pills": [
+        {"at": 1.3, "text": "Free-quote button", "icon": "→", "y": 1450}
+      ]
+    },
+    {
+      "clip": "summer-splash/home-scroll-phone",
+      "device": "phone",
+      "from": 2.4,
+      "dur": 1.6,
+      "head": "Then: <g>every service</g>",
+      "pills": [
+        {"at": 0.4, "text": "Photos for each", "icon": "●", "y": 1450}
+      ]
+    },
+    {
+      "clip": "summer-splash/home-scroll-phone",
+      "device": "phone",
+      "from": 4.0,
+      "dur": 1.2,
+      "head": "Why they should <g>pick you</g>"
+    },
+    {
+      "clip": "summer-splash/home-scroll-phone",
+      "device": "phone",
+      "from": 5.2,
+      "dur": 1.4,
+      "head": "Reviews <g>right there</g>",
+      "pills": [
+        {"at": 0.4, "text": "Star reviews", "icon": "★", "y": 1450}
+      ]
+    },
+    {
+      "kind": "text",
+      "dur": 2.6,
+      "head": "A pool company<br>site <g>we built</g><small>Mobile-first. Ready before they call</small>"
+    }
+  ],
+  "end": {
+    "dur": 4.0,
+    "cta": "Run a business?<br>Comment <g>WEBSITE</g><br>and we'll DM you"
+  },
+  "short": [0, 1, 4],
+  "caption": "One scroll. Dem decide. 📱\n\nHere's what a homepage should show, on a pool company website we built:\n✅ Up top: what you do + a free-quote button\n🏊 Every service, with photos\n💪 Why they should pick you\n⭐ Reviews right there on the page\n\nAll before the customer even calls.\n\nWebsites · Web apps · Mobile apps\nRun a business? Comment WEBSITE and we'll DM you 👇",
+  "hashtags": ["#jamaica", "#jamaicabusiness", "#smallbusinessjamaica", "#caribbeanbusiness", "#websitedesign", "#mobilefirst", "#aitkentechnology"]
+}

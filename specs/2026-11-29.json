@@ -1,0 +1,53 @@
+{
+  "id": "2026-11-29",
+  "project": "summer-splash",
+  "angle": "one-feature spotlight: the testimonials page on the pool company site we built (testimonials-scroll-phone only, explained): star reviews with names, right on the site, so new customers can read before they call",
+  "title": "Summer Splash reviews page spotlight ad",
+  "segments": [
+    {
+      "kind": "text",
+      "dur": 2.5,
+      "head": "Let your customers<br>do the <g>talking</g><small>One page on a site we built</small>"
+    },
+    {
+      "clip": "summer-splash/testimonials-scroll-phone",
+      "device": "phone",
+      "from": 0,
+      "dur": 2.0,
+      "enter": "rise",
+      "head": "Reviews <g>on the site</g>",
+      "pills": [
+        {"at": 0.8, "text": "Stars and names", "icon": "★", "y": 1480}
+      ]
+    },
+    {
+      "clip": "summer-splash/testimonials-scroll-phone",
+      "device": "phone",
+      "from": 2.0,
+      "dur": 3.3,
+      "dim": true,
+      "head": "Easy to <g>trust</g>",
+      "pills": [
+        {"at": 0.8, "text": "No digging through comments", "icon": "✓", "y": 1100},
+        {"at": 2.0, "text": "Read before they call", "icon": "☎", "y": 1480}
+      ]
+    },
+    {
+      "kind": "text",
+      "dur": 2.6,
+      "head": "Customers check<br><g>before they call</g><small>Give them something good to read</small>"
+    },
+    {
+      "kind": "text",
+      "dur": 2.5,
+      "head": "Built for a<br><g>pool company</g><small>Your business could be next</small>"
+    }
+  ],
+  "end": {
+    "dur": 4.0,
+    "cta": "Run a business?<br>Comment <g>WEBSITE</g><br>and we'll DM you"
+  },
+  "short": [0, 2],
+  "caption": "Let your customers do the talking ⭐\n\nWe built this website for a pool company. Their reviews sit right on the site, with stars and names, so new customers can read them before they call.\n\nWebsites · Web apps · Mobile apps\nRun a business? Comment WEBSITE and we'll DM you 👇",
+  "hashtags": ["#jamaica", "#jamaicabusiness", "#smallbusinessjamaica", "#websitedesign", "#caribbeanbusiness", "#aitkentechnology"]
+}

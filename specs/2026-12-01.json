@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-01",
+  "project": "aitken-shipping",
+  "angle": "before/after in words: booking details chased across the chat ('send mi yuh address again?') → demo courier site where the customer books it themselves, gets a waybill number and tracks with it",
+  "title": "Aitken Shipping before/after booking ad",
+  "segments": [
+    {
+      "kind": "text",
+      "dur": 2.5,
+      "head": "\"Send mi yuh<br>address <g>again?</g>\"<small>Sound familiar?</small>"
+    },
+    {
+      "kind": "text",
+      "dur": 2.6,
+      "head": "<g>Before:</g> bookings<br>scattered in the chat<small>Names, parishes, weights, all over</small>"
+    },
+    {
+      "clip": "aitken-shipping/book-shipment-phone",
+      "device": "phone",
+      "from": 0,
+      "dur": 4.3,
+      "enter": "rise",
+      "head": "<g>After:</g> customers<br>fill it in themselves",
+      "pills": [
+        {"at": 1.0, "text": "Sender and recipient", "icon": "●", "y": 1300},
+        {"at": 2.8, "text": "Parish and weight", "icon": "●", "y": 1450}
+      ]
+    },
+    {
+      "clip": "aitken-shipping/book-shipment-phone",
+      "device": "phone",
+      "from": 4.3,
+      "dur": 3.1,
+      "head": "Booked, with a<br><g>waybill number</g>",
+      "pills": [
+        {"at": 1.4, "text": "Booking confirmed", "icon": "✓", "y": 1450}
+      ]
+    },
+    {
+      "clip": "aitken-shipping/track-parcel-phone",
+      "device": "phone",
+      "from": 0.5,
+      "dur": 4.5,
+      "head": "Then they <g>track it</g><br>with that number",
+      "pills": [
+        {"at": 2.5, "text": "Status and journey log", "icon": "✓", "y": 1450}
+      ]
+    },
+    {
+      "kind": "text",
+      "dur": 2.5,
+      "head": "A courier site<br><g>we built</g><small>A demo. Imagine this for your business</small>"
+    }
+  ],
+  "end": {
+    "dur": 4.0,
+    "cta": "Run a business?<br>Comment <g>WEBSITE</g><br>and we'll DM you"
+  },
+  "short": [0, 2, 3],
+  "caption": "\"Send mi yuh address again?\" 📦\n\nBefore: booking details scattered all over the chat.\nAfter: on this demo courier website we built, the customer books it themselves:\n📝 Sender and recipient\n📍 Parish and weight\n✅ Booking confirmed with a waybill number\n🔎 Then they track it with that number\n\nImagine this for your business.\n\nWebsites · Web apps · Mobile apps\nRun a business? Comment WEBSITE and we'll DM you 👇",
+  "hashtags": ["#jamaica", "#jamaicabusiness", "#courierjamaica", "#smallbusinessjamaica", "#caribbeanbusiness", "#websitedesign", "#aitkentechnology"]
+}
